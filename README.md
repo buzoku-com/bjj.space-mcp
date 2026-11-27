@@ -2,6 +2,8 @@
 
 # bjj.space MCP server
 
+[![bjj.space MCP connector](https://glama.ai/mcp/connectors/space.bjj/bjj-space/badges/score.svg)](https://glama.ai/mcp/connectors/space.bjj/bjj-space)
+
 A public, read-only [Model Context Protocol](https://modelcontextprotocol.io) server for Brazilian Jiu-Jitsu: gyms and their weekly timetables, open mats, competitions, camps, seminars, superfights, athletes with records and lineage, teams, event series and BJJ media, worldwide. The data comes from [bjj.space](https://bjj.space), the worldwide BJJ directory.
 
 | | |
