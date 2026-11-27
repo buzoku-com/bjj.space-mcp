@@ -3,8 +3,12 @@
   "name": "space.bjj/bjj-space",
   "title": "bjj.space",
   "description": "BJJ gyms, timetables, open mats, competitions, camps, seminars and athletes worldwide.",
-  "version": "2.0.2",
+  "version": "2.0.3",
   "websiteUrl": "https://bjj.space/ai",
+  "repository": {
+    "url": "https://github.com/buzoku-com/bjj.space-mcp",
+    "source": "github"
+  },
   "icons": [
     {
       "src": "https://bjj.space/mcp-icon.png",
