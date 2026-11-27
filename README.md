@@ -37,7 +37,7 @@ Plugins (older versions: Settings → Apps & Connectors → Advanced → Develop
 
 ### Cursor
 
-`~/.cursor/mcp.json` or `.cursor/mcp.json`:
+Install the bjj-space plugin from the Cursor Marketplace once it's listed. This repo is the plugin: `.cursor-plugin/plugin.json` and `mcp.json`. Or add the server by hand in `~/.cursor/mcp.json` or `.cursor/mcp.json`:
 
 ```json
 {

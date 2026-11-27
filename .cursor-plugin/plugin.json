@@ -1,0 +1,13 @@
+{
+  "name": "bjj-space",
+  "version": "2.0.2",
+  "description": "Find Brazilian Jiu-Jitsu gyms, class timetables, open mats, competitions, camps, seminars and athletes worldwide, from bjj.space. Read-only remote MCP server, no account needed.",
+  "author": {
+    "name": "bjj.space"
+  },
+  "homepage": "https://bjj.space/ai",
+  "repository": "https://github.com/buzoku-com/bjj.space-mcp",
+  "license": "MIT",
+  "keywords": ["bjj", "jiu-jitsu", "brazilian-jiu-jitsu", "gyms", "open-mats", "competitions", "mcp"],
+  "logo": "icon.svg"
+}
