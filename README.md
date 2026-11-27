@@ -76,6 +76,21 @@ Plugins (older versions: Settings → Apps & Connectors → Advanced → Develop
 }
 ```
 
+### Cline
+
+`cline_mcp_settings.json`:
+
+```json
+{
+  "mcpServers": {
+    "bjj-space": {
+      "type": "streamableHttp",
+      "url": "https://bjj.space/mcp"
+    }
+  }
+}
+```
+
 ### Any other client
 
 Point a streamable-HTTP MCP client at `https://bjj.space/mcp`. For clients that only speak stdio, use a bridge such as `npx mcp-remote https://bjj.space/mcp`.
