@@ -66,7 +66,13 @@ Install the bjj-space plugin from the Cursor Marketplace once it's listed. This 
 
 ### Gemini CLI
 
-`~/.gemini/settings.json`:
+Install it as an extension:
+
+```sh
+gemini extensions install https://github.com/buzoku-com/bjj.space-mcp
+```
+
+Or add the server by hand in `~/.gemini/settings.json`:
 
 ```json
 {
